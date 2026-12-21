@@ -1,6 +1,6 @@
 # 小白田野日记 · 公众号排版 Skill
 
-版本 **1.2.0**。规则见 [SKILL.md](SKILL.md)，更新历史见 [CHANGELOG.md](CHANGELOG.md)。本仓库只保留可复用规则、模板、通用图标及虚构测试示例，不含私人财务原稿、账单或原文章插图。
+版本 **1.3.0**。规则见 [SKILL.md](SKILL.md)，更新历史见 [CHANGELOG.md](CHANGELOG.md)。本仓库只保留可复用规则、模板、通用图标及虚构测试示例，不含私人财务原稿、账单或原文章插图。
 
 ## 最简单的调用
 把本仓库的 SKILL.md 和配套目录交给支持文件/仓库读取的 AI，或者在 ChatGPT 的 IP 项目中保留 Skill 文件和 ZIP。发送：

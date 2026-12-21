@@ -2,7 +2,7 @@
 name: xiaobai-wechat-layout
 description: 按小白的人文手记风格排版公众号文章，保留原文，加入有叙事节奏的插画，生成移动端兼容的 HTML 正文及深浅色预览。也适用于小白田野日记的局部换图、章节编号及按需优化公众号标题。触发词包括“按人文手记排版”“按小白田野日记排版”“调用我的排版 skill”。
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 # 小白公众号排版 Skill
 
