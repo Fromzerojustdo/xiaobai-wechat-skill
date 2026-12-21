@@ -5,6 +5,10 @@ from io import BytesIO
 from markdown_it import MarkdownIt
 from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
+if __package__:
+    from .headings import style_chapters
+else:
+    from headings import style_chapters
 ROOT = Path(__file__).resolve().parents[1]
 ST = json.loads((ROOT/'templates/styles.json').read_text(encoding='utf-8'))
 THEME = '日日有欢喜 · 人文手记'
@@ -13,7 +17,7 @@ def data_url(path):
     mime = 'image/png' if path.suffix.lower()=='.png' else 'image/jpeg'
     return f'data:{mime};base64,'+base64.b64encode(path.read_bytes()).decode('ascii')
 
-def render(source, out):
+def render(source, out, *, keep_headings=False):
     source, out = Path(source), Path(out)
     out.mkdir(parents=True,exist_ok=True); assets=out/'images'; assets.mkdir(exist_ok=True)
     md=MarkdownIt('commonmark', {'html':False}).enable('table')
@@ -30,10 +34,7 @@ def render(source, out):
         if len(children)==1 and getattr(children[0],'name',None)=='strong': p['style']=ST['quote']
     for tag in ('h2','ul','ol','li','strong','table','th','td'):
         for el in soup.find_all(tag): el['style']=ST[tag]
-    for el in soup.find_all('h2'):
-        m=re.match(r'^(\d{1,2})\s+(.*)$',el.get_text(),re.S)
-        if m:
-            el.clear(); span=soup.new_tag('span',style=ST['number']); span.string=m.group(1); el.append(span); el.append(' '+m.group(2))
+    style_chapters(soup, ST['number'], keep=keep_headings)
     for el in soup.find_all(['h3','h4']): el['style']=ST['h2'].replace('font-size:20px','font-size:18px')
     for el in soup.find_all('blockquote'): el['style']='margin:22px 0 26px;padding:12px 14px;border-left:3px solid #687D60;background:#EDEFE5;'
     for table in soup.find_all('table'):
@@ -59,4 +60,7 @@ def render(source, out):
     print(f'生成 {out}/preview.html、wechat.html 和 images/')
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__); parser.add_argument('source'); parser.add_argument('--out-dir',default='out'); args=parser.parse_args(); render(args.source,args.out_dir)
+    parser=argparse.ArgumentParser(description=__doc__); parser.add_argument('source'); parser.add_argument('--out-dir',default='out')
+    parser.add_argument('--keep-headings', action='store_true', help='保留原有章节标记，不补编号')
+    args=parser.parse_args()
+    render(args.source, args.out_dir, keep_headings=args.keep_headings)

@@ -1,6 +1,6 @@
 {
   "p": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#323C31;margin:0 0 18px;text-align:left;overflow-wrap:break-word;",
-  "h2": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;color:#323C31;font-size:20px;font-weight:700;line-height:1.55;margin:42px 0 20px;padding:11px 0 0;border-top:1px solid #D4DCCD;letter-spacing:0.5px;",
+  "h2": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;color:#323C31;font-size:20px;font-weight:700;line-height:1.55;margin:40px 0 20px;padding:0;border-bottom:1px solid #C2CDBB;overflow-wrap:anywhere;letter-spacing:0.5px;",
   "ul": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#323C31;padding-left:24px;margin:0 0 22px;",
   "ol": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#323C31;padding-left:24px;margin:0 0 22px;",
   "li": "margin:0 0 10px;padding-left:2px;",
@@ -9,7 +9,7 @@
   "th": "border:1px solid #D4DCCD;padding:10px 9px;text-align:left;vertical-align:top;word-break:break-word;width:32%;background:#EDEFE5;color:#687D60;font-weight:700;",
   "td": "border:1px solid #D4DCCD;padding:10px 9px;text-align:left;vertical-align:top;word-break:break-word;width:32%;background:#FAF8F2;",
   "quote": "font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#323C31;margin:0 0 18px;text-align:left;overflow-wrap:break-word;background:#EDEFE5;border-left:3px solid #687D60;padding:15px 17px;margin:22px 0 26px;",
-  "number": "font-family:Georgia,serif;font-size:22px;font-weight:700;color:#687D60;letter-spacing:0;",
+  "number": "font-family:Georgia,'Times New Roman',serif;font-size:23px;font-weight:700;color:#687D60;letter-spacing:0.4px;line-height:1.4;display:inline-block;padding:0 2px 6px 0;margin:0 5px -1px 0;border-bottom:3px solid #687D60;",
   "root": "background:#FAF8F2;color:#323C31;font-family:'Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif;padding:23px 19px 30px;box-sizing:border-box;",
   "image": "width:100%;max-width:100%;height:auto;display:block;border-radius:4px;margin:0 auto;",
   "image_p": "margin:0 0 22px;text-align:center;line-height:0;"
